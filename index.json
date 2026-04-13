@@ -11,7 +11,7 @@
       "version": "v2.004",
       "variants": ["regular"],
       "files": {
-        "regular": "source-han-sans-sc/SourceHanSansSC-VF.ttf"
+        "regular": "https://github.com/lyleLH/flyercard-fonts/releases/download/v1.0.0/SourceHanSansSC-VF.ttf"
       }
     },
     {
@@ -36,8 +36,8 @@
       "version": "v1.522",
       "variants": ["regular", "500"],
       "files": {
-        "regular": "lxgw-wenkai/LXGWWenKai-Regular.ttf",
-        "500": "lxgw-wenkai/LXGWWenKai-Medium.ttf"
+        "regular": "https://github.com/lyleLH/flyercard-fonts/releases/download/v1.0.0/LXGWWenKai-Regular.ttf",
+        "500": "https://github.com/lyleLH/flyercard-fonts/releases/download/v1.0.0/LXGWWenKai-Medium.ttf"
       }
     },
     {
@@ -98,7 +98,7 @@
       "version": "v3.126",
       "variants": ["regular"],
       "files": {
-        "regular": "xiaolai/Xiaolai-Regular.ttf"
+        "regular": "https://github.com/lyleLH/flyercard-fonts/releases/download/v1.0.0/Xiaolai-Regular.ttf"
       }
     }
   ]
