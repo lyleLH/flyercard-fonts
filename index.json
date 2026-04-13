@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-04-12",
   "fonts": [
     {
@@ -12,7 +12,8 @@
       "variants": ["regular"],
       "files": {
         "regular": "https://github.com/lyleLH/flyercard-fonts/releases/download/v1.0.0/SourceHanSansSC-VF.ttf"
-      }
+      },
+      "preview": "previews/source-han-sans-sc"
     },
     {
       "family": "Source Han Serif CN",
@@ -25,7 +26,8 @@
       "files": {
         "regular": "source-han-serif-cn/SourceHanSerifCN-Regular.otf",
         "bold": "source-han-serif-cn/SourceHanSerifCN-Bold.otf"
-      }
+      },
+      "preview": "previews/source-han-serif-cn"
     },
     {
       "family": "LXGW WenKai",
@@ -38,7 +40,8 @@
       "files": {
         "regular": "https://github.com/lyleLH/flyercard-fonts/releases/download/v1.0.0/LXGWWenKai-Regular.ttf",
         "500": "https://github.com/lyleLH/flyercard-fonts/releases/download/v1.0.0/LXGWWenKai-Medium.ttf"
-      }
+      },
+      "preview": "previews/lxgw-wenkai"
     },
     {
       "family": "Smiley Sans",
@@ -50,7 +53,8 @@
       "variants": ["regular"],
       "files": {
         "regular": "smiley-sans/SmileySans-Oblique.ttf"
-      }
+      },
+      "preview": "previews/smiley-sans"
     },
     {
       "family": "Yozai",
@@ -62,7 +66,8 @@
       "variants": ["regular"],
       "files": {
         "regular": "yozai/Yozai-Regular.ttf"
-      }
+      },
+      "preview": "previews/yozai"
     },
     {
       "family": "Chill Long Cang Kai",
@@ -75,7 +80,8 @@
       "files": {
         "regular": "chill-calligraphy/ChillLongCangKai_Regular.otf",
         "bold": "chill-calligraphy/ChillLongCangKai_Bold.otf"
-      }
+      },
+      "preview": "previews/chill-calligraphy"
     },
     {
       "family": "Xiaolai",
@@ -87,7 +93,8 @@
       "variants": ["regular"],
       "files": {
         "regular": "https://github.com/lyleLH/flyercard-fonts/releases/download/v1.0.0/Xiaolai-Regular.ttf"
-      }
+      },
+      "preview": "previews/xiaolai"
     }
   ]
 }
