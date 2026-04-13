@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "updated": "2026-04-12",
+  "fonts": [
+    {
+      "family": "Source Han Sans SC",
+      "familyLocalized": "思源黑体",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "subsets": ["chinese-simplified", "latin"],
+      "version": "v2.004",
+      "variants": ["regular", "bold"],
+      "files": {
+        "regular": "source-han-sans-sc/SourceHanSansSC-Regular.otf",
+        "bold": "source-han-sans-sc/SourceHanSansSC-Bold.otf"
+      }
+    },
+    {
+      "family": "Source Han Serif SC",
+      "familyLocalized": "思源宋体",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "subsets": ["chinese-simplified", "latin"],
+      "version": "v2.002",
+      "variants": ["regular", "bold"],
+      "files": {
+        "regular": "source-han-serif-sc/SourceHanSerifSC-Regular.otf",
+        "bold": "source-han-serif-sc/SourceHanSerifSC-Bold.otf"
+      }
+    },
+    {
+      "family": "LXGW WenKai",
+      "familyLocalized": "霞鹜文楷",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "subsets": ["chinese-simplified", "latin"],
+      "version": "v1.501",
+      "variants": ["regular", "bold"],
+      "files": {
+        "regular": "lxgw-wenkai/LXGWWenKai-Regular.ttf",
+        "bold": "lxgw-wenkai/LXGWWenKai-Bold.ttf"
+      }
+    },
+    {
+      "family": "Smiley Sans",
+      "familyLocalized": "得意黑",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "subsets": ["chinese-simplified", "latin"],
+      "version": "v2.0.1",
+      "variants": ["regular"],
+      "files": {
+        "regular": "smiley-sans/SmileySans-Oblique.ttf"
+      }
+    },
+    {
+      "family": "LXGW Neo XiHei",
+      "familyLocalized": "霞鹜新晰黑",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "subsets": ["chinese-simplified", "latin"],
+      "version": "v1.210",
+      "variants": ["regular"],
+      "files": {
+        "regular": "lxgw-neo-xihei/LXGWNeoXiHei.ttf"
+      }
+    }
+  ]
+}
