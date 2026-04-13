@@ -41,18 +41,6 @@
       }
     },
     {
-      "family": "LXGW Marker Gothic",
-      "familyLocalized": "霞鹜漫黑",
-      "category": "sans-serif",
-      "license": "OFL-1.1",
-      "subsets": ["chinese-simplified", "latin"],
-      "version": "v1.003",
-      "variants": ["regular"],
-      "files": {
-        "regular": "lxgw-marker-gothic/LXGWMarkerGothic-Regular.ttf"
-      }
-    },
-    {
       "family": "Smiley Sans",
       "familyLocalized": "得意黑",
       "category": "sans-serif",
